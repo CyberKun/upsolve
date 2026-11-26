@@ -1,6 +1,6 @@
 # Feature audit — 12 September 2026
 
-This audit continues the work recorded in `HANDOFF.md`. The repository started this continuation clean at `2597c3b` on `main`; completed implementation work was retained.
+This audit lists each feature with its test evidence, coverage and known limits.
 
 ## Feature inventory and evidence
 
